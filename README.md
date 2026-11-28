@@ -68,7 +68,7 @@ Jackin uploads the project as a working tree and a git bundle to `/sandbox/proje
 
 `mise run test` runs `prek run --all-files`: gitleaks, shellcheck and shfmt on `hooks/*.sh`, and hadolint on the `Dockerfile`. The shell files use shfmt with `-i 4 -ci`.
 
-`velnor-actions` generates the CI workflows from `.velnor/config.toml`. Do not edit them by hand. Run `velnor-actions generate` after a change to `.velnor/config.toml`, `mise.toml`, or `mise.lock`.
+`velnor-gen` generates `.github/workflows/ci.yml` from `.velnor/rust-ci.toml`. Do not edit it by hand. Run `velnor-gen generate` after a change to `.velnor/rust-ci.toml`, `mise.toml`, or `mise.lock`.
 
 ## License
 

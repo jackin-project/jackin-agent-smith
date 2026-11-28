@@ -1,0 +1,23 @@
+# SPDX-FileCopyrightText: 2026 Alexey Zhokhov
+# SPDX-License-Identifier: Apache-2.0
+
+runner = "ubuntu-26.04-scale-set"
+hosted = false
+fork_runner = "ubuntu-26.04"
+default_branch = "main"
+
+[[lint]]
+kind = "mise-task"
+id = "test"
+name = "Test"
+task = "test"
+tools = ["gitleaks", "hadolint", "prek", "shellcheck", "shfmt"]
+timeout_minutes = 10
+
+[[lint]]
+kind = "jactionlint"
+timeout_minutes = 10
+
+[[lint]]
+kind = "generated-check"
+timeout_minutes = 10
